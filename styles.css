@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135, #f3bcf0, #bc1bc2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+.cartao 
+    { position: relative;
+        z-index: 1;
+        background: rgba(255, 255, 0.85);
+        max-width: 420px;
+        width: 100%;
+        padding: 30px 25px;
+        border-radius: 25px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0, 0, 0.15);
+        animation: aparecer 1.2s ease;
+}
+
+h1 {
+    font-family: "great vibes, cursive";
+    font-size: 3rem;
+    color: #c2185b;
+    margin-bottom: 20px;
+
+}
+
+.foto {
+    width: 100%;
+    border-radius: 20px;
+    border: 5px solid#fff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+
+}
+.mensagem {
+    color: #c2185b;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+
+}
+
+.BK {
+    color: #c2185b;
+    margin-bottom: 10px;
+
+}
+audio {
+    width: 100%;
+
+}
+ .assinatura {
+    margin-top: 25px;
+    font-family: "great vibes", cursive;
+    font-size: 1.6rem;
+    color: #c2585b;
+
+
+ }
+
+ .coracoes {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+
+ }
+
+ .coracoes span {
+    position: absolute;
+    bottom: -40px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 20px;
+    animation: subir 8s linear infinite;
+
+ }
+
+ .coracoes span:nth-child(1)  { left: 5%;  font-size: 18px; animation-duration: 9s;  animation-delay: 0s; }
+.coracoes span:nth-child(2)  { left: 15%; font-size: 26px; animation-duration: 7s;  animation-delay: 2s; }
+.coracoes span:nth-child(3)  { left: 25%; font-size: 14px; animation-duration: 10s; animation-delay: 4s; }
+.coracoes span:nth-child(4)  { left: 35%; font-size: 22px; animation-duration: 8s;  animation-delay: 1s; }
+.coracoes span:nth-child(5)  { left: 45%; font-size: 30px; animation-duration: 11s; animation-delay: 3s; }
+.coracoes span:nth-child(6)  { left: 55%; font-size: 16px; animation-duration: 7s;  animation-delay: 5s; }
+.coracoes span:nth-child(7)  { left: 65%; font-size: 24px; animation-duration: 9s;  animation-delay: 2.5s; }
+.coracoes span:nth-child(8)  { left: 75%; font-size: 20px; animation-duration: 8s;  animation-delay: 6s; }
+.coracoes span:nth-child(9)  { left: 85%; font-size: 28px; animation-duration: 10s; animation-delay: 1.5s; }
+.coracoes span:nth-child(10) { left: 95%; font-size: 15px; animation-duration: 7s;  animation-delay: 3.5s; }
+
+/* Animação: coração sobe girando e some */
+@keyframes subir {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Animação: cartão aparece suave ao abrir */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
